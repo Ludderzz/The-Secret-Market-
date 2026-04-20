@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --parchment: #F5EDD8;
+  --parchment-dark: #EDE0C4;
+  --wood-dark: #2A1406;
+  --wood-mid: #3B1F0A;
+  --wood-light: #8B4513;
+  --wood-copper: #C8873A;
+  --wood-gold: #E8C88A;
+  --wood-ember: #E8720A;
+  --craft-green: #5C7A2D;
+  --craft-purple: #8B3A7A;
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'Lora', Georgia, serif;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background-color: var(--parchment);
+  color: var(--wood-dark);
+  font-family: var(--font-body);
+  min-height: 100vh;
+  overflow-x: hidden;
+}

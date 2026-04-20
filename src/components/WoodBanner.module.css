@@ -1,0 +1,102 @@
+.banner {
+  position: relative;
+  background-color: #2A1406;
+  overflow: hidden;
+  padding: 2.5rem 2rem 3rem;
+  text-align: center;
+}
+
+.woodTexture {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.grain {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent 0%, #1A0D03 20%, #4A2810 50%, #2C1708 80%, transparent 100%);
+  opacity: 0.5;
+  animation: grainShimmer 6s ease-in-out infinite alternate;
+}
+
+@keyframes grainShimmer {
+  from { opacity: 0.3; transform: scaleX(0.98); }
+  to   { opacity: 0.6; transform: scaleX(1.02); }
+}
+
+.scorchLeft {
+  position: absolute;
+  top: 40%;
+  left: 5%;
+  width: 160px;
+  height: 50px;
+  background: radial-gradient(ellipse, #1A0D03 0%, transparent 70%);
+  border-radius: 50%;
+  opacity: 0.4;
+}
+
+.scorchRight {
+  position: absolute;
+  top: 25%;
+  right: 8%;
+  width: 110px;
+  height: 35px;
+  background: radial-gradient(ellipse, #1A0D03 0%, transparent 70%);
+  border-radius: 50%;
+  opacity: 0.3;
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+}
+
+.eyebrow {
+  font-family: var(--font-display);
+  font-size: clamp(0.9rem, 2.5vw, 1.2rem);
+  font-weight: 700;
+  letter-spacing: 0.5em;
+  color: var(--wood-gold);
+  text-transform: uppercase;
+  margin-bottom: 0.3rem;
+  animation: fadeDown 0.8s ease both;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: clamp(3.5rem, 10vw, 6rem);
+  font-weight: 900;
+  color: var(--wood-copper);
+  letter-spacing: 0.06em;
+  line-height: 1;
+  text-shadow: 0 2px 12px rgba(0,0,0,0.5);
+  animation: fadeDown 0.8s 0.1s ease both;
+}
+
+.subtitle {
+  font-family: var(--font-display);
+  font-size: clamp(0.9rem, 2.5vw, 1.2rem);
+  font-weight: 700;
+  letter-spacing: 0.5em;
+  color: var(--wood-gold);
+  text-transform: uppercase;
+  margin-top: 0.3rem;
+  animation: fadeDown 0.8s 0.2s ease both;
+}
+
+.bottomEdge {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 6px;
+  background: linear-gradient(90deg, var(--wood-light), var(--wood-copper), var(--wood-light));
+}
+
+@keyframes fadeDown {
+  from { opacity: 0; transform: translateY(-12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}

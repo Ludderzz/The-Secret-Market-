@@ -1,0 +1,39 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 2rem 1rem;
+  background: var(--parchment-dark);
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 59px,
+      rgba(139, 69, 19, 0.06) 59px,
+      rgba(139, 69, 19, 0.06) 60px
+    );
+}
+
+.poster {
+  width: 100%;
+  max-width: 600px;
+  background: var(--parchment);
+  box-shadow:
+    0 2px 8px rgba(42,20,6,0.12),
+    0 12px 48px rgba(42,20,6,0.18),
+    0 0 0 1px rgba(139,69,19,0.15);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+@media (max-width: 480px) {
+  .page {
+    padding: 0;
+    background: var(--parchment);
+  }
+  .poster {
+    box-shadow: none;
+    border-radius: 0;
+  }
+}

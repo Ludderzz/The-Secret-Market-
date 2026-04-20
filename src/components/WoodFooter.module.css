@@ -1,0 +1,45 @@
+.footer {
+  position: relative;
+  background-color: #2A1406;
+  overflow: hidden;
+  padding: 1.4rem 2rem;
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.topEdge {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--wood-light), var(--wood-copper), var(--wood-light));
+}
+
+.woodTexture {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.grain {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 1.5px;
+  background: linear-gradient(90deg, transparent 0%, #1A0D03 25%, #4A2810 55%, #2C1708 80%, transparent 100%);
+  opacity: 0.45;
+}
+
+.text {
+  position: relative;
+  z-index: 1;
+  font-family: var(--font-display);
+  font-size: clamp(0.7rem, 2.2vw, 0.85rem);
+  font-weight: 700;
+  letter-spacing: 0.35em;
+  color: var(--wood-gold);
+  text-transform: uppercase;
+  opacity: 0.9;
+}

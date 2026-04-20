@@ -1,0 +1,57 @@
+.section {
+  padding: 2rem 1.5rem 1rem;
+  background: var(--parchment);
+}
+
+.borderTop, .borderBottom {
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--wood-light) 20%, var(--wood-copper) 50%, var(--wood-light) 80%, transparent);
+  opacity: 0.5;
+  margin: 0.5rem 2rem;
+  border-radius: 2px;
+}
+
+.borderBottom { margin-top: 1.5rem; }
+
+.grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem 2rem;
+  padding: 1.5rem 0;
+}
+
+.icon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  opacity: 0;
+  animation: popIn 0.6s ease forwards;
+  cursor: default;
+}
+
+.icon:hover .iconSvg {
+  transform: translateY(-4px) rotate(-3deg);
+}
+
+.iconSvg {
+  width: 64px;
+  height: 64px;
+  transition: transform 0.3s ease;
+  filter: drop-shadow(0 2px 4px rgba(42,20,6,0.2));
+}
+
+.iconLabel {
+  font-family: var(--font-body);
+  font-size: 0.65rem;
+  font-style: italic;
+  color: var(--wood-light);
+  text-align: center;
+  letter-spacing: 0.05em;
+}
+
+@keyframes popIn {
+  from { opacity: 0; transform: scale(0.7) translateY(10px); }
+  to   { opacity: 1; transform: scale(1) translateY(0); }
+}
